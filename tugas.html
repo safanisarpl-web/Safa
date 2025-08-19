@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harmoni Ungu</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+        text-align: center;
+    }
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #2e0f44;
+        padding: 10px 20px;
+    }
+    .navbar .logo {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+    }
+    .navbar .logo span {
+        margin-left: 8px;
+        font-size: 18px;
+    }
+    .navbar .menu {
+        font-size: 24px;
+        cursor: pointer;
+    }
+    /* Profil */
+    .profile-img {
+        margin-top: 30px;
+        border-radius: 50%;
+        overflow: hidden;
+        width: 150px;
+        height: 150px;
+        margin-left: auto;
+        margin-right: auto;
+        border: 3px solid white;
+    }
+    .profile-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .name {
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+    .desc {
+        font-size: 14px;
+        color: #d3d3d3;
+        margin-bottom: 20px;
+    }
+    /* Sosial Media */
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    .social-icons a {
+        background-color: white;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .social-icons img {
+        width: 24px;
+        height: 24px;
+    }
+    /* Tombol */
+    .btn {
+        background-color: #007bff;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 16px;
+        display: inline-block;
+    }
+    .btn:hover {
+        background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">
+        🎵 <span>Harmoni Ungu</span>
+    </div>
+    <div class="menu">☰</div>
+</div>
+
+<!-- Profil -->
+<div class="profile-img">
+    <img src="foto.jpg">
+</div>
+<div class="name">Nadin Amizah</div>
+<div class="desc">Penyanyi - Penulis</div>
+
+<!-- Sosial Media -->
+<div class="social-icons">
+    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg" alt="Spotify"></a>
+    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YouTube"></a>
+    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Music"></a>
+</div>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harmoni Ungu</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #2e0f44;
+        padding: 10px 20px;
+    }
+    .navbar .logo {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+    }
+    .navbar .logo span {
+        margin-left: 8px;
+        font-size: 18px;
+    }
+    .navbar .menu {
+        font-size: 24px;
+        cursor: pointer;
+    }
+    /* Bagian Tentang Saya */
+    section {
+        padding: 20px;
+        text-align: center;
+    }
+    section h2 {
+        margin-bottom: 10px;
+    }
+    section hr {
+        width: 80px;
+        margin: 0 auto 20px auto;
+        border: 1px solid rgba(255,255,255,0.4);
+    }
+    .about p {
+        max-width: 600px;
+        margin: 10px auto;
+        line-height: 1.6;
+        color: #e0e0e0;
+    }
+    /* Player Musik */
+    .player {
+        background-color: #3b006d;
+        padding: 15px;
+        border-radius: 12px;
+        margin: 20px auto;
+        max-width: 350px;
+        text-align: center;
+    }
+    .progress-bar {
+        height: 4px;
+        background-color: #222;
+        border-radius: 2px;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+    .progress {
+        height: 100%;
+        width: 40%;
+        background-color: #2196f3;
+    }
+    .controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+    .control-btn {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background-color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        color: black;
+        cursor: pointer;
+    }
+    .play-btn {
+        background-color: #2196f3;
+        color: white;
+        font-size: 26px;
+    }
+    .now-playing {
+        font-size: 14px;
+        color: #ccc;
+        margin-top: 10px;
+    }
+    /* Tabel Lagu */
+    .song-list {
+        max-width: 700px;
+        margin: 20px auto;
+        border-radius: 12px;
+        overflow: hidden;
+        background-color: rgba(0,0,0,0.3);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    thead {
+        background-color: #cfe2ff;
+        color: black;
+    }
+    thead th {
+        padding: 10px;
+        text-align: left;
+    }
+    tbody tr {
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    tbody td {
+        padding: 10px;
+    }
+    tbody tr:hover {
+        background-color: rgba(255,255,255,0.1);
+    }
+</style>
+</head>
+<body>
+
+
+</div>
+
+<!-- Tentang Saya -->
+<section class="about">
+    <h2>Tentang Nadin Amizah</h2>
+    <hr>
+    <p>Nadin Amizah Harahap adalah penyanyi-penulis lagu berkebangsaan Indonesia. Nadin terjun ke industri musik pada 2017 melalui kolaborasinya sebagai pengisi vokal dalam single "All Good" oleh Dipha Barus.</p>
+    <p>Lagu pertama yang dirilis oleh Nadin Amizah sebagai penyanyi solo adalah "Rumpang". Lagu ini dirilis pada tahun 2018.</p>
+</section>
+
+<!-- Daftar Lagu -->
+<section>
+    <h2>Daftar Lagu</h2>
+    <hr>
+    
+    <!-- Player -->
+    <div class="player">
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <div class="controls">
+            <div class="control-btn">⏮</div>
+            <div class="control-btn play-btn">▶️</div>
+            <div class="control-btn">⏭</div>
+        </div>
+        <div class="now-playing">Now Playing: Tapi Diterima</div>
+    </div>
+
+    <!-- Tabel -->
+    <div class="song-list">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Judul Lagu</th>
+                    <th>Album</th>
+                    <th>Durasi</th>
+                    <th>Tahun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>🎵 Tapi Diterima</td>
+                    <td>Untuk Dunia, Cinta, dan Kotornya</td>
+                    <td>5:31</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>🎵 Mendarah</td>
+                    <td>Selamat Ulang Tahun</td>
+                    <td>4:02</td>
+                    <td>2020</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>🎵 Berpayung Tuhan</td>
+                    <td>Untuk Dunia, Cinta, dan Kotornya</td>
+                    <td>4:57</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>🎵 Di Akhir Perang</td>
+                    <td>Untuk Dunia, Cinta, dan Kotornya</td>
+                    <td>3:58</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>🎵 Bertaut</td>
+                    <td>Selamat Ulang Tahun</td>
+                    <td>5:15</td>
+                    <td>2020</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>🎵 Beranjak Dewasa</td>
+                    <td>Selamat Ulang Tahun</td>
+                    <td>4:57</td>
+                    <td>2020</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+</body>
+</html>
+
+
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #2d0b41;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #3a0d54;
+            padding: 10px 20px;
+        }
+
+        header h1 {
+            font-size: 18px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+        }
+
+        header h1::before {
+            content: "🎵 ";
+        }
+
+        .menu-icon {
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        main h2 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background-color: rgba(255,255,255,0.2);
+            margin-bottom: 20px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #3a0d54;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .card-text {
+            padding: 10px;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .card-subtitle {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+
+
+    <main>
+        <h2>Video</h2>
+        <hr>
+
+        <div class="gallery">
+            <div class="card">
+                <video controls>
+                  <source src="video1.mp4">
+             </video>
+                <div class="card-text">
+                    <p class="card-title">Live Performance</p>
+                    <p class="card-subtitle">Port Of Play Festival 2023</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <video controls>
+                    <source src="video2.mp4">
+            </video>
+             <div class="card-text">
+                    <p class="card-title">Live Performance</p>
+                    <p class="card-subtitle">Port Of Play Festival 2023</p>
+                </div>
+            </div>
+                
+
+            <div class="card">
+               <video controls>
+                    <source src="video3.mp4">
+            </video>
+                <div class="card-text">
+                    <p class="card-title">Festival</p>
+                    <p class="card-subtitle">Senang-Senang Festival Vol 2.0 2023</p>
+                </div>
+            </div>
+
+           
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #4B0082;
+        color: white;
+    }
+    .container {
+        max-width: 500px;
+        margin: auto;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,0.3);
+        margin: 10px 0 20px;
+    }
+    .video-card {
+        background-color: #5E2B97;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+    iframe, .video-placeholder {
+        width: 100%;
+        height: 250px;
+        border: none;
+    }
+    .video-placeholder {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #333;
+        color: #ccc;
+        font-size: 14px;
+    }
+    .video-info {
+        padding: 10px;
+        background-color: #666;
+    }
+    .video-title {
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .video-desc {
+        font-size: 14px;
+        color: #ddd;
+    }
+</style>
+</head>
+<body>
